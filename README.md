@@ -1,1 +1,0 @@
-# Student-mark-calculator
